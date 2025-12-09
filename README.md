@@ -4,8 +4,9 @@
 
 ### 2023
 - Implemented: 1-15
-- TODO: 16-25
 
 ### 2024
 - Implemented: 1-8
-- TODO: 9-25
+
+### 2025
+- Implemented: 
