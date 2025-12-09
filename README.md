@@ -7,4 +7,5 @@
 - TODO: 16-25
 
 ### 2024
-- TODO: 1-25
+- Implemented: 1-8
+- TODO: 9-25
